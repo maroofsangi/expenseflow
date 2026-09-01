@@ -1,0 +1,80 @@
+<svg viewBox="0 0 1100 620" xmlns="http://www.w3.org/2000/svg" font-family="Segoe UI, Roboto, sans-serif">
+  <rect width="1100" height="620" fill="#0f172a" />
+
+  <!-- header -->
+  <circle cx="40" cy="40" r="5" fill="#2E9EF7" />
+  <text x="54" y="47" font-size="20" font-weight="800" fill="#ffffff">ExpenseFlow</text>
+  <rect x="800" y="24" width="110" height="32" rx="8" fill="#1e293b" stroke="#2b3a52" />
+  <text x="855" y="45" font-size="12.5" fill="#e2e8f0" text-anchor="middle" font-weight="600">⬇ Export CSV</text>
+  <rect x="922" y="24" width="90" height="32" rx="8" fill="#1e293b" stroke="#2b3a52" />
+  <text x="967" y="45" font-size="12.5" fill="#e2e8f0" text-anchor="middle" font-weight="600">Clear All</text>
+
+  <!-- summary cards -->
+  <g>
+    <rect x="30" y="80" width="330" height="110" rx="12" fill="#1e293b" stroke="#2b3a52" />
+    <text x="50" y="112" font-size="12" fill="#94a3b8">BALANCE</text>
+    <text x="50" y="148" font-size="26" font-weight="800" fill="#60a5fa">$2,172.51</text>
+
+    <rect x="380" y="80" width="330" height="110" rx="12" fill="#1e293b" stroke="#2b3a52" />
+    <text x="400" y="112" font-size="12" fill="#94a3b8">TOTAL INCOME</text>
+    <text x="400" y="148" font-size="26" font-weight="800" fill="#22c55e">$2,500.00</text>
+
+    <rect x="730" y="80" width="340" height="110" rx="12" fill="#1e293b" stroke="#2b3a52" />
+    <text x="750" y="112" font-size="12" fill="#94a3b8">TOTAL EXPENSES</text>
+    <text x="750" y="148" font-size="26" font-weight="800" fill="#ef4444">$327.49</text>
+  </g>
+
+  <!-- add transaction panel -->
+  <rect x="30" y="212" width="590" height="230" rx="12" fill="#1e293b" stroke="#2b3a52" />
+  <text x="50" y="242" font-size="15" fill="#e2e8f0" font-weight="700">Add Transaction</text>
+  <rect x="50" y="258" width="270" height="34" rx="8" fill="rgba(34,197,94,.08)" stroke="#22c55e" />
+  <text x="185" y="280" font-size="13" fill="#22c55e" text-anchor="middle" font-weight="600">+ Income</text>
+  <rect x="330" y="258" width="270" height="34" rx="8" fill="#132238" stroke="#2b3a52" />
+  <text x="465" y="280" font-size="13" fill="#94a3b8" text-anchor="middle" font-weight="600">− Expense</text>
+
+  <text x="50" y="316" font-size="11" fill="#94a3b8">AMOUNT</text>
+  <rect x="50" y="322" width="270" height="34" rx="8" fill="#132238" stroke="#2b3a52" />
+  <text x="465" y="316" font-size="11" fill="#94a3b8">CATEGORY</text>
+  <rect x="330" y="322" width="270" height="34" rx="8" fill="#132238" stroke="#2b3a52" />
+  <text x="350" y="344" font-size="13" fill="#e2e8f0">💼 Salary</text>
+
+  <text x="50" y="380" font-size="11" fill="#94a3b8">DATE</text>
+  <rect x="50" y="386" width="270" height="34" rx="8" fill="#132238" stroke="#2b3a52" />
+  <text x="465" y="380" font-size="11" fill="#94a3b8">NOTE (OPTIONAL)</text>
+  <rect x="330" y="386" width="270" height="34" rx="8" fill="#132238" stroke="#2b3a52" />
+
+  <!-- transactions panel -->
+  <rect x="30" y="456" width="590" height="150" rx="12" fill="#1e293b" stroke="#2b3a52" />
+  <text x="50" y="486" font-size="15" fill="#e2e8f0" font-weight="700">Transactions</text>
+  <g font-size="12">
+    <rect x="50" y="500" width="44" height="24" rx="12" fill="rgba(46,158,247,.1)" stroke="#2E9EF7" />
+    <text x="72" y="516" fill="#60a5fa" text-anchor="middle">All</text>
+  </g>
+  <line x1="50" y1="536" x2="600" y2="536" stroke="#2b3a52" />
+  <text x="50" y="558" font-size="13.5" fill="#e2e8f0" font-weight="600">💼 Monthly salary</text>
+  <text x="50" y="573" font-size="11.5" fill="#94a3b8">Salary · 2026-08-31</text>
+  <text x="600" y="562" font-size="13.5" fill="#22c55e" font-weight="700" text-anchor="end">+$2,500.00</text>
+
+  <!-- category breakdown -->
+  <rect x="640" y="212" width="430" height="394" rx="12" fill="#1e293b" stroke="#2b3a52" />
+  <text x="660" y="242" font-size="15" fill="#e2e8f0" font-weight="700">Spending by Category</text>
+
+  <g transform="translate(750,330)">
+    <circle r="65" fill="none" stroke="#eab308" stroke-width="30" stroke-dasharray="150 259" transform="rotate(-90)" />
+    <circle r="65" fill="none" stroke="#ec4899" stroke-width="30" stroke-dasharray="90 319" stroke-dashoffset="-150" transform="rotate(-90)" />
+    <circle r="65" fill="none" stroke="#f97316" stroke-width="30" stroke-dasharray="45 364" stroke-dashoffset="-240" transform="rotate(-90)" />
+    <circle r="65" fill="none" stroke="#a855f7" stroke-width="30" stroke-dasharray="30 379" stroke-dashoffset="-285" transform="rotate(-90)" />
+    <circle r="65" fill="none" stroke="#3b82f6" stroke-width="30" stroke-dasharray="12 397" stroke-dashoffset="-315" transform="rotate(-90)" />
+    <circle r="48" fill="#1e293b" />
+  </g>
+
+  <g font-size="13" fill="#e2e8f0">
+    <circle cx="850" cy="290" r="5" fill="#eab308" /><text x="862" y="295">🧾 Bills &amp; Utilities</text><text x="1050" y="295" fill="#94a3b8" text-anchor="end">45.8%</text>
+    <circle cx="850" cy="320" r="5" fill="#ec4899" /><text x="862" y="325">🛍️ Shopping</text><text x="1050" y="325" fill="#94a3b8" text-anchor="end">27.5%</text>
+    <circle cx="850" cy="350" r="5" fill="#f97316" /><text x="862" y="355">🍔 Food &amp; Dining</text><text x="1050" y="355" fill="#94a3b8" text-anchor="end">13.9%</text>
+    <circle cx="850" cy="380" r="5" fill="#a855f7" /><text x="862" y="385">🎬 Entertainment</text><text x="1050" y="385" fill="#94a3b8" text-anchor="end">9.2%</text>
+    <circle cx="850" cy="410" r="5" fill="#3b82f6" /><text x="862" y="415">🚗 Transport</text><text x="1050" y="415" fill="#94a3b8" text-anchor="end">3.7%</text>
+  </g>
+
+  <text x="550" y="612" font-size="11" fill="#64748b" text-anchor="middle">Data is stored only in your browser (localStorage) — nothing is sent anywhere.</text>
+</svg>
